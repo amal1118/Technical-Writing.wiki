@@ -1,3 +1,6 @@
 # create a mail link
 [amalalz118@gmail.com](amalalz118@gmail.com)
 
+## Create a link to YouTube Video
+<img src="https://img.youtube.com/vi/e6wnSFswoNuT2ovV/0.jpg">
+style="width:100%;">
