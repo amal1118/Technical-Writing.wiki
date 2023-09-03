@@ -17,6 +17,7 @@ In this page we will explain in detail how to use the calculator app.
 
 
 ### Problems you may encounter
-
-1.When you put 0 as the divisor, an error will result.
-2.When subtracting a small number from a large number, the result is negative.
+| Problems you may encounter|-|
+---|---
+|1.|When you put 0 as the divisor, an error will result.|
+|2.|When subtracting a small number from a large number, the result is negative.|
