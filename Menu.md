@@ -7,5 +7,5 @@
 
 ### Links of pages
 
-1. [Technical-Writing](#overview)
-2. [Technical-Writing](#how-to-use-a-calculater)
+1.( [Technical-Writing](#overview))
+2.([Technical-Writing](#how-to-use-a-calculater))
