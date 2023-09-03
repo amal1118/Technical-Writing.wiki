@@ -3,7 +3,7 @@
 In this page we will explain in detail how to use the calculator app.
 
 ## Steps
-|Steps|
+|Steps|-|
 ---|---
 |1.|Open the calculator find the power button if there is one (AC).|
 |2.|To subtract 2 numbers ues(-) press the "-" button between any 2 numbers to subtract.|
