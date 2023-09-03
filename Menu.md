@@ -3,4 +3,4 @@
 
 ## Create a link to YouTube Video
 <img src="https://img.youtube.com/vi/e6wnSFswoNuT2ovV/0.jpg">
-style="width:100%;">
+<style="width:100%;">
